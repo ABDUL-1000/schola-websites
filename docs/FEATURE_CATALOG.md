@@ -83,3 +83,22 @@ A staff member can hold several roles. Legacy staff with `roles = ADMIN` count a
 - Session rollover: promotion and carrying balances forward
 - Result lock / publish workflow; watermarked report cards
 - Bulk Excel import of students; library and inventory
+
+### Recruitment
+- Vacancies with their own job link (draft / open / closed, closing date, extra application questions). Free plan: 1 open vacancy at a time.
+- Candidates apply with CV, photo and documents (consent tick-box); one active application per person per school; confirmation email.
+- Pipeline: applied → shortlisted → invited → tested → interviewed → passed / not successful → hired (or turned down). Every step optional; hire from any stage.
+- Invitations email date, time, venue and a personal CBT access code.
+- Recruitment CBT: objective + theory questions (or imported from the question bank), shuffle, supervised sessions with a 6-digit code, live monitor, auto-submit at time-up, theory marking.
+- Interview criteria and panel scoring (school portal or staff "Interviews" page), averaged; weighted total and pass mark with manual override.
+- Publish results: every candidate emailed their CBT, interview and total scores. Hire → pending staff applications → approval → appointment letter.
+- New "HR / Recruitment" staff role (Admin and HR can run recruitment from the staff portal). Unsuccessful candidates' CVs deleted a month after the decision.
+
+### AI
+- Teachers: AI lesson notes, lesson plans and exam questions (saved results reused at no cost).
+- Scan to type: photograph a printed or handwritten paper (up to 10 pages); AI returns sections, questions, options and marks for review beside the photo (unclear parts and AI-suggested answers flagged), then saves into a written paper or CBT exam. Each page counts as one AI generation.
+- Student AI Tutor: typed or photographed questions, step-by-step answers at class level (solve, explain, quiz me, check my answer), saved conversations, paused during CBT exams, school can switch off and set the per-student daily limit.
+- Limits: platform defaults plus per-school overrides and a daily cap across all schools, set in the super admin (AI usage page).
+
+### Downloads
+- Any written paper or CBT exam downloads as PDF or as an editable Word (.docx) document on the school letterhead, with or without the marking guide.

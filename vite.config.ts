@@ -21,6 +21,8 @@ const config = defineConfig({
       prerender: {
         enabled: true,
         crawlLinks: true,
+        // Installer files live on the server, not in the build (see src/constants/downloads.ts).
+        filter: ({ path }) => !path.startsWith('/installers/'),
       },
     }),
 

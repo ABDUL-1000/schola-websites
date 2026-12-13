@@ -72,6 +72,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  to="/downloads"
+                  className="text-muted-foreground hover:text-primary text-sm transition-colors"
+                >
+                  Downloads
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/book-demo"
                   className="text-primary font-medium hover:underline text-sm transition-colors"
                 >

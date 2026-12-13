@@ -7,6 +7,11 @@ name: Schola Website CI/CD
 #   ~/htdocs/schola-websites/releases/<commit>   one folder per deploy (the newest 3 are kept)
 #   ~/htdocs/schola-websites/dist  ->  releases/<commit>   the folder CloudPanel serves; switched in one step
 # Roll back:  cd ~/htdocs/schola-websites && ls releases && ln -sfn releases/<older> dist
+#
+# Downloads (the Exam Centre and Kiosk installers, too big for git) stay in
+#   ~/htdocs/schola-websites/installers/
+# and every release links it in, so https://<site>/installers/<file> survives deploys
+# (the /downloads page lists them; see src/constants/downloads.ts).
 on:
   pull_request:
     branches: [main]
@@ -103,6 +108,11 @@ jobs:
             tar -xzf "$SITE/incoming/site.tgz" -C "$REL"
             rm -f "$SITE/incoming/site.tgz"
             test -f "$REL/index.html"
+
+            # Installers live outside the releases (see the top of this file).
+            mkdir -p "$SITE/installers"
+            rm -rf "$REL/installers"
+            ln -sfn ../../installers "$REL/installers"
 
             # First run only: the live folder is a real folder. Keep it as a backup.
             if [ -d "$SITE/$LIVE_DIR" ] && [ ! -L "$SITE/$LIVE_DIR" ]; then
