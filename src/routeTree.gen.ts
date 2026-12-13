@@ -15,6 +15,7 @@ import { Route as PagesIndexRouteImport } from './routes/_pages/index'
 import { Route as PagesAboutRouteImport } from './routes/_pages/about'
 import { Route as PagesBookDemoRouteImport } from './routes/_pages/book-demo'
 import { Route as PagesContactRouteImport } from './routes/_pages/contact'
+import { Route as PagesDownloadsRouteImport } from './routes/_pages/downloads'
 import { Route as PagesFaqRouteImport } from './routes/_pages/faq'
 import { Route as PagesFeaturesRouteImport } from './routes/_pages/features'
 import { Route as PagesLegalRouteImport } from './routes/_pages/legal'
@@ -49,6 +50,11 @@ const PagesBookDemoRoute = PagesBookDemoRouteImport.update({
 const PagesContactRoute = PagesContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => PagesRouteRoute,
+} as any)
+const PagesDownloadsRoute = PagesDownloadsRouteImport.update({
+  id: '/downloads',
+  path: '/downloads',
   getParentRoute: () => PagesRouteRoute,
 } as any)
 const PagesFaqRoute = PagesFaqRouteImport.update({
@@ -88,6 +94,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof PagesAboutRoute
   '/book-demo': typeof PagesBookDemoRoute
   '/contact': typeof PagesContactRoute
+  '/downloads': typeof PagesDownloadsRoute
   '/faq': typeof PagesFaqRoute
   '/features': typeof PagesFeaturesRoute
   '/legal': typeof PagesLegalRoute
@@ -100,6 +107,7 @@ export interface FileRoutesByTo {
   '/about': typeof PagesAboutRoute
   '/book-demo': typeof PagesBookDemoRoute
   '/contact': typeof PagesContactRoute
+  '/downloads': typeof PagesDownloadsRoute
   '/faq': typeof PagesFaqRoute
   '/features': typeof PagesFeaturesRoute
   '/legal': typeof PagesLegalRoute
@@ -115,6 +123,7 @@ export interface FileRoutesById {
   '/_pages/about': typeof PagesAboutRoute
   '/_pages/book-demo': typeof PagesBookDemoRoute
   '/_pages/contact': typeof PagesContactRoute
+  '/_pages/downloads': typeof PagesDownloadsRoute
   '/_pages/faq': typeof PagesFaqRoute
   '/_pages/features': typeof PagesFeaturesRoute
   '/_pages/legal': typeof PagesLegalRoute
@@ -131,6 +140,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/book-demo'
     | '/contact'
+    | '/downloads'
     | '/faq'
     | '/features'
     | '/legal'
@@ -143,6 +153,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/book-demo'
     | '/contact'
+    | '/downloads'
     | '/faq'
     | '/features'
     | '/legal'
@@ -157,6 +168,7 @@ export interface FileRouteTypes {
     | '/_pages/about'
     | '/_pages/book-demo'
     | '/_pages/contact'
+    | '/_pages/downloads'
     | '/_pages/faq'
     | '/_pages/features'
     | '/_pages/legal'
@@ -215,6 +227,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PagesContactRouteImport
       parentRoute: typeof PagesRouteRoute
     }
+    '/_pages/downloads': {
+      id: '/_pages/downloads'
+      path: '/downloads'
+      fullPath: '/downloads'
+      preLoaderRoute: typeof PagesDownloadsRouteImport
+      parentRoute: typeof PagesRouteRoute
+    }
     '/_pages/faq': {
       id: '/_pages/faq'
       path: '/faq'
@@ -264,6 +283,7 @@ interface PagesRouteRouteChildren {
   PagesAboutRoute: typeof PagesAboutRoute
   PagesBookDemoRoute: typeof PagesBookDemoRoute
   PagesContactRoute: typeof PagesContactRoute
+  PagesDownloadsRoute: typeof PagesDownloadsRoute
   PagesFaqRoute: typeof PagesFaqRoute
   PagesFeaturesRoute: typeof PagesFeaturesRoute
   PagesLegalRoute: typeof PagesLegalRoute
@@ -277,6 +297,7 @@ const PagesRouteRouteChildren: PagesRouteRouteChildren = {
   PagesAboutRoute: PagesAboutRoute,
   PagesBookDemoRoute: PagesBookDemoRoute,
   PagesContactRoute: PagesContactRoute,
+  PagesDownloadsRoute: PagesDownloadsRoute,
   PagesFaqRoute: PagesFaqRoute,
   PagesFeaturesRoute: PagesFeaturesRoute,
   PagesLegalRoute: PagesLegalRoute,
