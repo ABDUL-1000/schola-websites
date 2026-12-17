@@ -37,11 +37,11 @@ export const Route = createFileRoute('/_pages/about')({
       },
       {
         property: 'og:url',
-        content: 'https://edumatrix.xyz/about',
+        content: 'https://schola.com.ng/about',
       },
       {
         property: 'og:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
       {
         name: 'twitter:card',
@@ -58,13 +58,13 @@ export const Route = createFileRoute('/_pages/about')({
       },
       {
         name: 'twitter:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
     ],
     links: [
       {
         rel: 'canonical',
-        href: 'https://edumatrix.xyz/about',
+        href: 'https://schola.com.ng/about',
       },
     ],
   }),
@@ -76,8 +76,8 @@ const jsonLd = {
   mainEntity: {
     '@type': 'Organization',
     name: 'Schola',
-    url: 'https://edumatrix.xyz',
-    logo: 'https://edumatrix.xyz/og-image.png',
+    url: 'https://schola.com.ng',
+    logo: 'https://schola.com.ng/og-image.png',
     description:
       'Learn more about Schola, our story, our values, and the team building the future of school management.',
   },

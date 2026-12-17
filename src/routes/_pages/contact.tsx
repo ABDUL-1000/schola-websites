@@ -35,11 +35,11 @@ export const Route = createFileRoute('/_pages/contact')({
       },
       {
         property: 'og:url',
-        content: 'https://edumatrix.xyz/contact',
+        content: 'https://schola.com.ng/contact',
       },
       {
         property: 'og:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
       {
         name: 'twitter:card',
@@ -56,13 +56,13 @@ export const Route = createFileRoute('/_pages/contact')({
       },
       {
         name: 'twitter:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
     ],
     links: [
       {
         rel: 'canonical',
-        href: 'https://edumatrix.xyz/contact',
+        href: 'https://schola.com.ng/contact',
       },
     ],
   }),
@@ -74,7 +74,7 @@ const jsonLd = {
   name: 'Contact Schola Support',
   description:
     'Get in touch with the Schola team. We are here to help you revolutionize your school management.',
-  url: 'https://edumatrix.xyz/contact',
+  url: 'https://schola.com.ng/contact',
 }
 
 function RouteComponent() {

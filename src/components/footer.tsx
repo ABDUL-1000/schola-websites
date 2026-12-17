@@ -1,4 +1,4 @@
-import { GraduationCap, Twitter, Linkedin, Mail } from 'lucide-react'
+import { Twitter, Linkedin, Mail } from 'lucide-react'
 import { Link } from '@tanstack/react-router'
 
 export function Footer() {
@@ -9,7 +9,7 @@ export function Footer() {
           {/* Brand col */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 font-bold text-xl text-primary mb-4">
-              <GraduationCap className="size-7" />
+              <img src="/schola_logo.png" alt="" className="size-9 object-contain" />
               <span>Schola</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
