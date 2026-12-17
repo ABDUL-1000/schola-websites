@@ -43,11 +43,11 @@ export const Route = createFileRoute('/_pages/')({
       },
       {
         property: 'og:url',
-        content: 'https://edumatrix.xyz/',
+        content: 'https://schola.com.ng/',
       },
       {
         property: 'og:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
       {
         name: 'twitter:card',
@@ -64,13 +64,13 @@ export const Route = createFileRoute('/_pages/')({
       },
       {
         name: 'twitter:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
     ],
     links: [
       {
         rel: 'canonical',
-        href: 'https://edumatrix.xyz/',
+        href: 'https://schola.com.ng/',
       },
     ],
   }),
@@ -82,7 +82,7 @@ const jsonLd = {
   name: 'Schola',
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Any',
-  url: 'https://edumatrix.xyz',
+  url: 'https://schola.com.ng',
   description:
     'School management platform for results and report cards, school fees, exam approval and online admissions, with a dashboard for every role.',
   offers: {

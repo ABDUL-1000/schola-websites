@@ -16,14 +16,14 @@ export const Route = createFileRoute('/_pages/pricing')({
       { property: 'og:title', content: 'Pricing | Schola' },
       { property: 'og:description', content: description },
       { property: 'og:type', content: 'website' },
-      { property: 'og:url', content: 'https://edumatrix.xyz/pricing' },
-      { property: 'og:image', content: 'https://edumatrix.xyz/og-image.png' },
+      { property: 'og:url', content: 'https://schola.com.ng/pricing' },
+      { property: 'og:image', content: 'https://schola.com.ng/og-image.png' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Pricing | Schola' },
       { name: 'twitter:description', content: description },
-      { name: 'twitter:image', content: 'https://edumatrix.xyz/og-image.png' },
+      { name: 'twitter:image', content: 'https://schola.com.ng/og-image.png' },
     ],
-    links: [{ rel: 'canonical', href: 'https://edumatrix.xyz/pricing' }],
+    links: [{ rel: 'canonical', href: 'https://schola.com.ng/pricing' }],
   }),
 })
 

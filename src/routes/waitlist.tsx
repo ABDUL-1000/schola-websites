@@ -36,11 +36,11 @@ export const Route = createFileRoute('/waitlist')({
       },
       {
         property: 'og:url',
-        content: 'https://edumatrix.xyz/waitlist',
+        content: 'https://schola.com.ng/waitlist',
       },
       {
         property: 'og:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
       {
         name: 'twitter:card',
@@ -57,13 +57,13 @@ export const Route = createFileRoute('/waitlist')({
       },
       {
         name: 'twitter:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
     ],
     links: [
       {
         rel: 'canonical',
-        href: 'https://edumatrix.xyz/waitlist',
+        href: 'https://schola.com.ng/waitlist',
       },
     ],
   }),

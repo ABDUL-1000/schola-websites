@@ -38,11 +38,11 @@ export const Route = createFileRoute('/_pages/features')({
       },
       {
         property: 'og:url',
-        content: 'https://edumatrix.xyz/features',
+        content: 'https://schola.com.ng/features',
       },
       {
         property: 'og:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
       {
         name: 'twitter:card',
@@ -59,13 +59,13 @@ export const Route = createFileRoute('/_pages/features')({
       },
       {
         name: 'twitter:image',
-        content: 'https://edumatrix.xyz/og-image.png',
+        content: 'https://schola.com.ng/og-image.png',
       },
     ],
     links: [
       {
         rel: 'canonical',
-        href: 'https://edumatrix.xyz/features',
+        href: 'https://schola.com.ng/features',
       },
     ],
   }),
