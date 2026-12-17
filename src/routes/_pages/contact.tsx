@@ -39,7 +39,7 @@ export const Route = createFileRoute('/_pages/contact')({
       },
       {
         property: 'og:image',
-        content: 'https://schola.com.ng/og-image.png',
+        content: 'https://schola.com.ng/og-image.png?v=2',
       },
       {
         name: 'twitter:card',
@@ -56,7 +56,7 @@ export const Route = createFileRoute('/_pages/contact')({
       },
       {
         name: 'twitter:image',
-        content: 'https://schola.com.ng/og-image.png',
+        content: 'https://schola.com.ng/og-image.png?v=2',
       },
     ],
     links: [

@@ -41,7 +41,7 @@ export const Route = createFileRoute('/_pages/about')({
       },
       {
         property: 'og:image',
-        content: 'https://schola.com.ng/og-image.png',
+        content: 'https://schola.com.ng/og-image.png?v=2',
       },
       {
         name: 'twitter:card',
@@ -58,7 +58,7 @@ export const Route = createFileRoute('/_pages/about')({
       },
       {
         name: 'twitter:image',
-        content: 'https://schola.com.ng/og-image.png',
+        content: 'https://schola.com.ng/og-image.png?v=2',
       },
     ],
     links: [
@@ -77,7 +77,7 @@ const jsonLd = {
     '@type': 'Organization',
     name: 'Schola',
     url: 'https://schola.com.ng',
-    logo: 'https://schola.com.ng/og-image.png',
+    logo: 'https://schola.com.ng/og-image.png?v=2',
     description:
       'Learn more about Schola, our story, our values, and the team building the future of school management.',
   },

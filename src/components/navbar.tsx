@@ -63,7 +63,7 @@ export function Navbar() {
             <Link to="/" className="flex items-center cursor-pointer">
               {/* hover:opacity-80 transition-opacity text-primary */}
               <Image
-                src="/schola_logo.png"
+                src="/schola_logo.png?v=2"
                 alt="Schola"
                 layout="fixed"
                 width={40}
@@ -71,7 +71,7 @@ export function Navbar() {
                 className="block md:hidden"
               />
               <Image
-                src="/schola_logo_full.png"
+                src="/schola_logo_full.png?v=2"
                 alt="Schola"
                 layout="fixed"
                 width={133}
@@ -79,7 +79,7 @@ export function Navbar() {
                 className="hidden md:block dark:md:hidden"
               />
               <Image
-                src="/schola_logo_full_white.png"
+                src="/schola_logo_full_white.png?v=2"
                 alt="Schola"
                 layout="fixed"
                 width={133}
@@ -156,7 +156,7 @@ export function Navbar() {
             className="flex items-center"
           >
             <Image
-              src="/schola_logo.png"
+              src="/schola_logo.png?v=2"
               alt="Schola"
               layout="fixed"
               width={32}
