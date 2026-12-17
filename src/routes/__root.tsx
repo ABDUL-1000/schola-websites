@@ -29,7 +29,7 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
       {
         title: 'Schola - The Future of School Management System',
       },
-      { name: 'theme-color', content: '#0f3d5e' },
+      { name: 'theme-color', content: '#0B2D5B' },
     ],
     links: [
       {

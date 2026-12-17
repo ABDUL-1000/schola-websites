@@ -74,9 +74,17 @@ export function Navbar() {
                 src="/schola_logo_full.png"
                 alt="Schola"
                 layout="fixed"
-                width={150}
+                width={133}
                 height={40}
-                className="hidden md:block"
+                className="hidden md:block dark:md:hidden"
+              />
+              <Image
+                src="/schola_logo_full_white.png"
+                alt="Schola"
+                layout="fixed"
+                width={133}
+                height={40}
+                className="hidden dark:md:block"
               />
             </Link>
 
