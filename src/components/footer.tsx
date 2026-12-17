@@ -9,7 +9,7 @@ export function Footer() {
           {/* Brand col */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 font-bold text-xl text-primary mb-4">
-              <img src="/schola_logo.png" alt="" className="size-9 object-contain" />
+              <img src="/schola_logo.png?v=2" alt="" className="size-9 object-contain" />
               <span>Schola</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
