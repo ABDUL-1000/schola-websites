@@ -25,11 +25,11 @@ export interface DesktopApp {
 export const EXAM_CENTRE: DesktopApp = {
   id: 'exam-centre',
   name: 'Schola Exam Centre',
-  version: '0.1.2',
-  file: 'schola-exam-centre-setup-0.1.2.exe',
-  size: 124_561_139,
-  sha256: 'fe142802b29d697adc774be04e145425881ac402c4e84949cf45740475274dd4',
-  releasedAt: '2026-12-14',
+  version: '0.1.3',
+  file: 'schola-exam-centre-setup-0.1.3.exe',
+  size: 124_565_566,
+  sha256: 'a41f4e04d89d002abaeec61da70981112a8cc516e3fc21299ff20a9d45a8286a',
+  releasedAt: '2026-12-29',
 }
 
 export const EXAM_KIOSK: DesktopApp = {
